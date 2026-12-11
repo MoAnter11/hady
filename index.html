@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211b1b">
+<meta name="description" content="Hady Atef Saeed — Architecture, architectural design, drafting, 3D modeling and visualization portfolio.">
+<title>Hady Atef Saeed | Architecture Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#211d1d;--bg2:#292322;--panel:#302927;--cream:#eadfd2;--muted:#b9a99c;--burgundy:#71332f;--burgundy2:#8c4840;--bronze:#b18c70;--line:rgba(234,223,210,.15);--white:#f7f1eb;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}body.ar{font-family:"Cairo",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:10;background:rgba(33,29,29,.88);backdrop-filter:blur(16px)}.brand{font:800 19px Manrope,sans-serif;letter-spacing:.12em;color:var(--white)}.brand span{color:var(--bronze)}.nav{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d4c5b8}.nav a:hover{color:white}.actions{display:flex;gap:10px;align-items:center}.lang,.menu-btn{border:1px solid var(--line);background:transparent;color:var(--cream);padding:9px 14px;border-radius:99px;cursor:pointer;font-size:12px}.menu-btn{display:none}.hero{min-height:calc(100vh - 82px);display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:7%;padding:70px 0 86px;position:relative}.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:#783d3720;filter:blur(65px);left:-160px;top:18%;pointer-events:none}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--bronze)}h1{font:800 clamp(42px,6vw,78px)/1.02 Manrope,sans-serif;letter-spacing:-.055em;color:var(--white);margin:24px 0 14px}h1 span{display:block;color:var(--bronze);font-weight:500}.role{font-size:clamp(16px,2vw,21px);color:#d8c7b8;margin:0 0 22px}.intro{color:var(--muted);max-width:540px;font-size:15px}.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 20px;border-radius:4px;border:1px solid var(--bronze);font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--burgundy);border-color:var(--burgundy);color:#fff}.btn:hover{transform:translateY(-3px);background:var(--burgundy2);border-color:var(--burgundy2)}.hero-meta{display:flex;gap:28px;margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.hero-meta strong{display:block;color:var(--cream);font-weight:600;margin-bottom:3px}.portrait-wrap{position:relative;max-width:470px;justify-self:end;width:100%;padding:14px}.portrait-wrap:before{content:"";position:absolute;inset:0 0 0 15%;border:1px solid #a77f656e;transform:translate(14px,14px)}.portrait{position:relative;z-index:1;width:100%;height:min(660px,72vh);object-fit:cover;object-position:center 25%;filter:saturate(.78) contrast(1.04);display:block}.portrait-label{position:absolute;z-index:2;bottom:38px;left:-26px;background:var(--burgundy);padding:16px 20px;box-shadow:0 14px 40px #0005}.portrait-label small{display:block;color:#e0c9b9;font-size:9px;letter-spacing:.18em}.portrait-label b{font:600 14px Manrope,sans-serif;color:white}.scroll-note{position:absolute;bottom:24px;left:0;color:#8d7e73;font-size:10px;letter-spacing:.2em;text-transform:uppercase}.section{padding:110px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.kicker{font-size:10px;letter-spacing:.22em;color:var(--bronze);text-transform:uppercase}.section h2{font:700 clamp(32px,4vw,48px)/1.12 Manrope,sans-serif;color:var(--white);letter-spacing:-.04em;margin:12px 0 0}.section-intro{max-width:430px;color:var(--muted);font-size:14px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%}.about-copy{font-size:17px;color:#d5c6ba;max-width:610px}.about-copy p{margin:0 0 18px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:22px;border:1px solid var(--line);background:linear-gradient(140deg,#ffffff08,transparent);min-height:115px}.fact small{display:block;color:var(--bronze);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}.fact b{font-size:14px;font-weight:600;color:var(--cream)}.project-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.project{position:relative;overflow:hidden;background:#2d2725;min-height:300px;cursor:pointer;border:1px solid var(--line)}.project:nth-child(1),.project:nth-child(2){grid-column:span 6}.project:nth-child(n+3){grid-column:span 4}.project img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1);filter:saturate(.82)}.project:hover img{transform:scale(1.055)}.project:after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(transparent,#130f0fdf)}.project-info{position:absolute;z-index:1;bottom:22px;left:24px;right:24px}.project-info small{color:#d6b69f;letter-spacing:.17em;font-size:9px;text-transform:uppercase}.project-info h3{font:600 22px Manrope,sans-serif;margin:7px 0 0;color:#fff}.project-info p{font-size:12px;color:#d7c9bf;margin:5px 0 0}.project-arrow{position:absolute;z-index:2;right:20px;top:20px;width:38px;height:38px;border-radius:50%;background:#211d1dbb;display:grid;place-items:center;border:1px solid #ffffff40}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.skill{padding:26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:150px}.skill b{font:600 18px Manrope,sans-serif;color:var(--white)}.skill p{font-size:12px;color:var(--muted);margin:8px 0 0}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:60px}.timeline h3{font:600 20px Manrope,sans-serif;color:var(--white);margin:0 0 22px}.timeline-item{padding:0 0 24px 20px;border-left:1px solid #946c5d;position:relative}.timeline-item:before{content:"";position:absolute;left:-4px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--bronze)}.timeline-item b{display:block;font-size:14px;color:var(--cream)}.timeline-item span{font-size:12px;color:var(--muted)}.contact{background:linear-gradient(120deg,#3b2927,#241e1d 65%);padding:80px;margin-bottom:90px;display:grid;grid-template-columns:1fr auto;gap:35px;align-items:center;border:1px solid #9c716044}.contact h2{font:700 clamp(32px,4vw,52px)/1.1 Manrope,sans-serif;margin:12px 0;color:white}.contact p{color:#c6b3a5;max-width:500px}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.contact-side{display:flex;flex-direction:column;gap:14px;min-width:230px;font-size:13px;color:#e1d3c7}.contact-side a:hover{color:var(--bronze)}footer{padding:25px 0 38px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#8f8178;font-size:11px}.modal{position:fixed;inset:0;background:#100d0df2;z-index:30;display:none;overflow:auto;padding:35px 20px}.modal.open{display:block}.modal-inner{max-width:1050px;margin:35px auto;background:#292322;border:1px solid var(--line);position:relative}.modal-close{position:sticky;top:12px;float:right;margin:12px;background:#4a3732;color:white;border:0;border-radius:50%;width:42px;height:42px;cursor:pointer;z-index:3;font-size:22px}.modal-content{padding:35px}.modal-content h2{font:700 34px Manrope,sans-serif;margin:0 0 10px}.modal-content p{color:var(--muted);max-width:760px}.modal-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.modal-gallery img{width:100%;display:block;cursor:zoom-in}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.rtl{text-align:right}.rtl .eyebrow:before{display:none}.rtl .eyebrow:after{content:"";width:34px;height:1px;background:var(--bronze)}.rtl .portrait-label{left:auto;right:-26px}.rtl .timeline-item{padding:0 20px 24px 0;border-left:0;border-right:1px solid #946c5d}.rtl .timeline-item:before{left:auto;right:-4px}.rtl .project-info{left:24px;right:24px}.rtl .project-arrow{right:auto;left:20px}
+@media(max-width:800px){.nav{display:none;position:absolute;top:81px;left:0;right:0;background:#282120;padding:22px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav.show{display:flex}.menu-btn{display:block}.hero{grid-template-columns:1fr;gap:42px;padding:55px 0 80px}.hero-copy{order:2}.portrait-wrap{order:1;justify-self:center;max-width:420px}.portrait{height:480px}.scroll-note{display:none}.section{padding:78px 0}.section-head{display:block}.section-intro{margin-top:18px}.about-grid{grid-template-columns:1fr;gap:30px}.project:nth-child(n){grid-column:span 6}.skills-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr;gap:30px}.contact{padding:40px 28px;grid-template-columns:1fr}.contact-side{margin-top:10px}}
+@media(max-width:520px){.wrap{width:min(100% - 32px,var(--max))}.topbar{height:70px}.brand{font-size:15px}.nav{top:69px}.hero{min-height:auto;padding-top:35px}.portrait{height:420px}.portrait-wrap{max-width:340px}.portrait-label{left:-8px;bottom:25px}.rtl .portrait-label{right:-8px}.hero-meta{gap:18px;flex-wrap:wrap}.hero-meta>div{min-width:95px}.project:nth-child(n){grid-column:span 12}.project,.project img{min-height:250px}.skills-grid{grid-template-columns:1fr 1fr}.skill{padding:18px 14px;min-height:130px}.skill b{font-size:15px}.modal-gallery{grid-template-columns:1fr}.modal-content{padding:25px 18px}.modal-content h2{font-size:27px}.contact{margin-bottom:55px;padding:32px 22px}footer{gap:15px;flex-direction:column}.section h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
+    <a class="brand" href="#home">HADY ATEF<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#journey" data-en="Journey" data-ar="المسيرة">Journey</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" type="button">العربية</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow" data-en="Architecture portfolio · 2025" data-ar="ملف الأعمال المعمارية · 2025">Architecture portfolio · 2025</div>
+    <h1>HADY ATEF <span>SAEED.</span></h1>
+    <p class="role" data-en="Architecture & Engineering Graduate" data-ar="خريج الهندسة المعمارية والتكنولوجيا">Architecture & Engineering Graduate</p>
+    <p class="intro" data-en="I’m an architecture graduate interested in architectural design, drafting, 3D modeling and visualization. I turn design ideas into clear drawings and compelling visual presentations." data-ar="خريج هندسة مهتم بالتصميم المعماري والرسم الهندسي والنمذجة ثلاثية الأبعاد والإظهار المعماري. أعمل على تحويل الأفكار التصميمية إلى رسومات واضحة وعروض بصرية مؤثرة.">I’m an architecture graduate interested in architectural design, drafting, 3D modeling and visualization. I turn design ideas into clear drawings and compelling visual presentations.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#projects"><span data-en="Explore projects" data-ar="استكشف المشاريع">Explore projects</span> ↗</a>
+      <a class="btn" href="assets/Hady-Atef-Saeed-CV.pdf" target="_blank"><span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span> ↓</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>GIZA, EGYPT</strong><span data-en="Based in" data-ar="مقر الإقامة">Based in</span></div>
+      <div><strong>2020 — 2025</strong><span data-en="Academic journey" data-ar="المسيرة الدراسية">Academic journey</span></div>
+      <div><strong>EN / AR</strong><span data-en="Languages" data-ar="اللغات">Languages</span></div>
+    </div>
+  </div>
+  <div class="portrait-wrap">
+    <img class="portrait" src="assets/hady-portrait.jpg" alt="Portrait of Hady Atef Saeed">
+    <div class="portrait-label"><small data-en="DESIGNING WITH PURPOSE" data-ar="تصميم برؤية وهدف">DESIGNING WITH PURPOSE</small><b>Hady Atef Saeed</b></div>
+  </div>
+  <div class="scroll-note" data-en="Scroll to discover ↓" data-ar="مرر للأسفل لاكتشاف المزيد ↓">Scroll to discover ↓</div>
+</section>
+
+<section class="section" id="about">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div><div class="kicker" data-en="A little introduction" data-ar="تعريف مختصر">A little introduction</div><h2 data-en="About me" data-ar="نبذة عني">About me</h2></div>
+   <p class="section-intro" data-en="A foundation in architectural engineering, supported by practical training and project-based experience." data-ar="خلفية في الهندسة المعمارية، تدعمها تدريبات عملية وتجارب قائمة على المشاريع.">A foundation in architectural engineering, supported by practical training and project-based experience.</p>
+  </div>
+  <div class="about-grid reveal">
+   <div class="about-copy">
+    <p data-en="I hold a Bachelor's degree in Engineering and Technology from the High Institute of Engineering and Technology, Menoufia (2020–2025), with an overall grade of Very Good." data-ar="حاصل على بكالوريوس الهندسة والتكنولوجيا من المعهد العالي للهندسة والتكنولوجيا بالمنوفية، خلال الفترة من 2020 إلى 2025، بتقدير عام جيد جدا.">I hold a Bachelor's degree in Engineering and Technology from the High Institute of Engineering and Technology, Menoufia (2020–2025), with an overall grade of Good.</p>
+    <p data-en="My interests include architectural drafting, design support, 3D modeling, architectural visualization and finishing works. I value attention to detail, teamwork and continuous learning." data-ar="تشمل اهتماماتي الرسم المعماري ودعم التصميم والنمذجة ثلاثية الأبعاد والإظهار المعماري وأعمال التشطيبات. أهتم بالتفاصيل والعمل الجماعي والتعلم المستمر.">My interests include architectural drafting, design support, 3D modeling, architectural visualization and finishing works. I value attention to detail, teamwork and continuous learning.</p>
+   </div>
+   <div class="facts">
+    <div class="fact"><small data-en="Education" data-ar="التعليم">Education</small><b data-en="Bachelor's Degree" data-ar="بكالوريوس الهندسة">Bachelor's Degree</b></div>
+    <div class="fact"><small data-en="Institute" data-ar="المعهد">Institute</small><b data-en="HIET · Menoufia" data-ar="المعهد العالي · المنوفية">HIET · Menoufia</b></div>
+    <div class="fact"><small data-en="English" data-ar="اللغة الإنجليزية">English</small><b data-en="Upper Intermediate" data-ar="فوق المتوسط">Upper Intermediate</b></div>
+    <div class="fact"><small data-en="Availability" data-ar="التوفر">Availability</small><b data-en="Entry-level opportunities" data-ar="فرص بمستوى مبتدئ">Entry-level opportunities</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="projects">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div><div class="kicker" data-en="Selected works" data-ar="نماذج من الأعمال">Selected works</div><h2 data-en="Projects & explorations" data-ar="المشاريع والأعمال">Projects & explorations</h2></div>
+   <p class="section-intro" data-en="A selection of architectural, hospitality, mixed-use and interior design work from the portfolio." data-ar="مجموعة مختارة من أعمال التصميم المعماري والضيافة والمباني متعددة الاستخدامات والتصميم الداخلي.">A selection of architectural, hospitality, mixed-use and interior design work from the portfolio.</p>
+  </div>
+  <div class="project-grid reveal">
+   <article class="project" data-project="sports"><img src="assets/sports-cover.jpg" alt="Sports complex architectural visualization"><div class="project-arrow">↗</div><div class="project-info"><small>01 / ARCHITECTURAL DESIGN</small><h3 data-en="Sports Complex for People of Determination" data-ar="مجمع رياضي للأشخاص ذوي الإعاقة">Sports Complex for People of Determination</h3><p data-en="Masterplan · Stadium · Sports facilities" data-ar="مخطط عام · استاد · منشآت رياضية">Masterplan · Stadium · Sports facilities</p></div></article>
+   <article class="project" data-project="resort"><img src="assets/resort-cover.jpg" alt="Coastal resort architectural visualization"><div class="project-arrow">↗</div><div class="project-info"><small>02 / HOSPITALITY</small><h3 data-en="Coastal Resort — Hurghada" data-ar="منتجع ساحلي — الغردقة">Coastal Resort — Hurghada</h3><p data-en="Resort masterplan · Hotel · Chalets · Marina" data-ar="مخطط منتجع · فندق · شاليهات · مارينا">Resort masterplan · Hotel · Chalets · Marina</p></div></article>
+   <article class="project" data-project="mixed"><img src="assets/mixed-cover.jpg" alt="Mixed use building architectural visualization"><div class="project-arrow">↗</div><div class="project-info"><small>03 / MIXED USE</small><h3 data-en="Mixed-Use Building" data-ar="مبنى متعدد الاستخدامات">Mixed-Use Building</h3><p data-en="Commercial · Administrative · Residential" data-ar="تجاري · إداري · سكني">Commercial · Administrative · Residential</p></div></article>
+   <article class="project" data-project="interior"><img src="assets/interior-cover.jpg" alt="Interior design project"><div class="project-arrow">↗</div><div class="project-info"><small>04 / INTERIOR DESIGN</small><h3 data-en="Interior Design Projects" data-ar="مشاريع التصميم الداخلي">Interior Design Projects</h3><p data-en="Living · Dining · Bedroom · TV unit" data-ar="معيشة · طعام · غرفة نوم · وحدة تلفاز">Living · Dining · Bedroom · TV unit</p></div></article>
+   <article class="project" data-project="school"><img src="assets/school-cover.jpg" alt="Sama Misr Schools entrance design"><div class="project-arrow">↗</div><div class="project-info"><small>05 / FREELANCE PROJECT</small><h3 data-en="Sama Misr Schools" data-ar="مدارس سما مصر">Sama Misr Schools</h3><p data-en="Exterior design · Development · Site supervision" data-ar="تصميم خارجي · تطوير · إشراف بالموقع">Exterior design · Development · Site supervision</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="skills">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker" data-en="Tools & capabilities" data-ar="الأدوات والقدرات">Tools & capabilities</div><h2 data-en="Technical skills" data-ar="المهارات التقنية">Technical skills</h2></div><p class="section-intro" data-en="Software and capabilities listed in the CV." data-ar="البرامج والمهارات المذكورة في السيرة الذاتية.">Software and capabilities listed in the CV.</p></div>
+  <div class="skills-grid reveal">
+   <div class="skill"><b>AutoCAD</b><p data-en="2D drafting & architectural drawing production" data-ar="الرسم ثنائي الأبعاد وإنتاج اللوحات المعمارية">2D drafting & architectural drawing production</p></div>
+   <div class="skill"><b>Revit</b><p data-en="Building Information Modeling & architectural modeling" data-ar="نمذجة معلومات المباني والنمذجة المعمارية">Building Information Modeling & architectural modeling</p></div>
+   <div class="skill"><b>SketchUp</b><p data-en="3D modeling & design development" data-ar="النمذجة ثلاثية الأبعاد وتطوير التصميم">3D modeling & design development</p></div>
+   <div class="skill"><b>Lumion</b><p data-en="Architectural visualization & rendering" data-ar="الإظهار المعماري وإنتاج الرندرات">Architectural visualization & rendering</p></div>
+   <div class="skill"><b>3ds Max</b><p data-en="3D modeling & design development" data-ar="النمذجة ثلاثية الأبعاد وتطوير التصميم">3D modeling & design development</p></div>
+   <div class="skill"><b>Adobe Photoshop</b><p data-en="Presentation boards, image editing & visual communication" data-ar="لوحات العرض وتحرير الصور والتواصل البصري">Presentation boards, image editing & visual communication</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="journey">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker" data-en="Background" data-ar="الخلفية المهنية">Background</div><h2 data-en="Education & training" data-ar="التعليم والتدريب">Education & training</h2></div></div>
+  <div class="timeline reveal">
+   <div><h3 data-en="Education" data-ar="التعليم">Education</h3>
+    <div class="timeline-item"><b data-en="Bachelor's Degree in Engineering and Technology" data-ar="بكالوريوس الهندسة والتكنولوجيا">Bachelor's Degree in Engineering and Technology</b><span data-en="High Institute of Engineering and Technology, Menoufia · 2020–2025 · Overall Grade: Good" data-ar="المعهد العالي للهندسة والتكنولوجيا بالمنوفية · 2020–2025 · التقدير العام: جيد">High Institute of Engineering and Technology, Menoufia · 2020–2025 · Overall Grade: Good</span></div>
+   </div>
+   <div><h3 data-en="Training & courses" data-ar="التدريب والدورات">Training & courses</h3>
+    <div class="timeline-item"><b data-en="Architectural Technical Course" data-ar="دورة فنية معمارية">Architectural Technical Course</b><span data-en="Completed" data-ar="مكتملة">Completed</span></div>
+    <div class="timeline-item"><b data-en="Architectural Finishing Works Course" data-ar="دورة أعمال التشطيبات المعمارية">Architectural Finishing Works Course</b><span data-en="Completed" data-ar="مكتملة">Completed</span></div>
+    <div class="timeline-item"><b>Delta Block</b><span data-en="Practical Training" data-ar="تدريب عملي">Practical Training</span></div>
+    <div class="timeline-item"><b>Learning Ship</b><span data-en="Practical Training" data-ar="تدريب عملي">Practical Training</span></div>
+    <div class="timeline-item"><b>Solid Company</b><span data-en="Practical Training" data-ar="تدريب عملي">Practical Training</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="wrap contact" id="contact">
+ <div>
+  <div class="kicker" data-en="Have a project in mind?" data-ar="هل لديك مشروع؟">Have a project in mind?</div>
+  <h2 data-en="Let’s create<br>something meaningful." data-ar="لنعمل معاً على<br>شيء مميز.">Let’s create<br>something meaningful.</h2>
+  <p data-en="For architectural opportunities, freelance projects or collaboration, feel free to get in touch." data-ar="للتواصل بشأن فرص العمل المعماري أو المشاريع المستقلة أو التعاون، يسعدني استقبال رسالتك.">For architectural opportunities, freelance projects or collaboration, feel free to get in touch.</p>
+  <div class="contact-links">
+   <a class="btn primary" href="mailto:hadyatef67@gmail.com" data-en="Send an email ↗" data-ar="إرسال بريد إلكتروني ↗">Send an email ↗</a>
+   <a class="btn" href="assets/Hady-Atef-Saeed-Portfolio.pdf" target="_blank" data-en="View full portfolio ↗" data-ar="عرض ملف الأعمال كاملاً ↗">View full portfolio ↗</a>
+  </div>
+ </div>
+ <div class="contact-side">
+  <a href="tel:+201008930375">+20 100 893 0375</a>
+  <a href="mailto:hadyatef67@gmail.com">hadyatef67@gmail.com</a>
+  <span data-en="Giza, Egypt" data-ar="الجيزة، مصر">Giza, Egypt</span>
+ </div>
+</section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Hady Atef Saeed</span><span data-en="Architecture · Design · Visualization" data-ar="عمارة · تصميم · إظهار معماري">Architecture · Design · Visualization</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+<div class="modal" id="projectModal" aria-hidden="true"><div class="modal-inner"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-content" id="modalContent"></div></div></div>
+<script>
+const projectData={
+ sports:{title:["Sports Complex for People of Determination","مجمع رياضي للأشخاص ذوي الإعاقة"],desc:["A comprehensive sports complex concept bringing together a main stadium, administrative facilities, hotel accommodation, sports halls and a swimming pool. The portfolio includes masterplanning, floor plans, sections and structural studies.","تصور لمجمع رياضي متكامل يجمع بين استاد رئيسي ومرافق إدارية وإقامة فندقية وصالات رياضية وحمام سباحة. يتضمن ملف الأعمال المخطط العام والمساقط والقطاعات والدراسات الإنشائية."],images:["sports-masterplan","sports-stadium","sports-admin","sports-hotel","sports-halls","sports-pool","sports-aerial"]},
+ resort:{title:["Coastal Resort — Hurghada","منتجع ساحلي — الغردقة"],desc:["A coastal hospitality masterplan organized across three terraced levels: entrance and administration, hotel accommodation, and recreational spaces with private chalets, lagoons, landscaped areas and a yacht marina.","مخطط لمنتجع ساحلي موزع على ثلاثة مستويات: المدخل والإدارة، منطقة الفندق، ثم المناطق الترفيهية التي تضم شاليهات خاصة وبحيرات ومناطق منسقة ومارينا لليخوت."],images:["resort-masterplan","resort-hotel","resort-pool","resort-marina","resort-overview"]},
+ mixed:{title:["Mixed-Use Building","مبنى متعدد الاستخدامات"],desc:["An organic podium and stepped tower that combine a commercial mall, administrative offices and residential floors. The design uses geometric shading louvers for privacy, climate control and views.","مبنى يجمع بين قاعدة تجارية وبرج متدرج يضم مولاً تجارياً ومكاتب إدارية ووحدات سكنية. يستخدم التصميم كاسرات شمس هندسية لتحقيق الخصوصية والتحكم المناخي والإطلالات."],images:["mixed-front","mixed-tower","mixed-evening","mixed-side","mixed-night"]},
+ interior:{title:["Interior Design Projects","مشاريع التصميم الداخلي"],desc:["A warm contemporary interior direction using natural wood veneer, marble-look finishes, glass and soft neutral textiles, with clean lines and integrated lighting across living, dining, bedroom and TV-unit spaces.","اتجاه تصميم داخلي معاصر ودافئ يستخدم قشرة الخشب الطبيعية والتشطيبات الشبيهة بالرخام والزجاج والأقمشة المحايدة، مع خطوط بسيطة وإضاءة مدمجة في مساحات المعيشة والطعام وغرف النوم ووحدة التلفاز."],images:["interior-tv","interior-dining","interior-bedroom","interior-living","interior-dark"]},
+ school:{title:["Sama Misr Schools","مدارس سما مصر"],desc:["A freelance exterior-design project developed from an initial 3D concept through design development and on-site execution. The entrance gate features a cantilevered canopy, geometric façade elements and vertical shading fins. The portfolio documents before, during and after stages.","مشروع تصميم خارجي مستقل بدأ من الفكرة والتصور ثلاثي الأبعاد، مروراً بتطوير التصميم، وصولاً إلى التنفيذ بالموقع. تتميز بوابة المدرسة بمظلة بارزة وعناصر هندسية بالواجهة وكاسرات شمس رأسية. يوثق ملف الأعمال مراحل ما قبل التنفيذ وأثناءه وبعده."],images:["school-before","school-during","school-after"]}
+};
+const modal=document.getElementById('projectModal'),modalContent=document.getElementById('modalContent');
+let currentLang='en';
+function openProject(key){const p=projectData[key];const i=currentLang==='ar'?1:0;modalContent.innerHTML=`<div class="kicker">SELECTED PROJECT / ${key.toUpperCase()}</div><h2>${p.title[i]}</h2><p>${p.desc[i]}</p><div class="modal-gallery">${p.images.map(n=>`<img src="assets/${n}.jpg" alt="${p.title[i]}" loading="lazy" onclick="window.open(this.src,'_blank')">`).join('')}</div>`;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+/* ====== روابط ملفات الـ PDF على Google Drive ======
+   ضع رابط المشاركة (Share link) لكل مشروع بدل الكلمة PASTE_..._LINK
+   ولو سبت المكان فاضي أو سبته زي ما هو، هيفتح المعرض (الصور) القديم بدل الـ PDF */
+const projectPDFs={
+ sports:'https://drive.google.com/file/d/1j4VBEKMgbYbNwa_vbCp1DLHLfXSZErwo/view?usp=sharing',
+ resort:'https://drive.google.com/file/d/14_fvA38lPq8mZonBt0g-TNjmlpYsVhGv/view?usp=sharing',
+ mixed:'https://drive.google.com/file/d/1UI8Zqy0vLLJHpWhtfK3dnmex5bcaeNJ6/view?usp=sharing',
+ interior:'https://drive.google.com/file/d/1HH-LjM39aqRSaN-DcmKGUCXeKw8Vd09n/view?usp=sharing',
+ school:'https://drive.google.com/file/d/1YL2bGHfGtEo5Lvl6bra0pRvyveEuNyT9/view?usp=sharing'
+};
+function drivePreview(url){const m=url.match(/\/d\/([\w-]+)/)||url.match(/[?&]id=([\w-]+)/);return m?`https://drive.google.com/file/d/${m[1]}/preview`:url}
+function openProjectPDF(key){const link=projectPDFs[key];if(link&&/^https?:\/\//.test(link)){window.open(drivePreview(link),'_blank','noopener')}else{openProject(key)}}
+document.querySelectorAll('.project').forEach(el=>{el.setAttribute('role','link');el.setAttribute('tabindex','0');el.addEventListener('click',()=>openProjectPDF(el.dataset.project));el.addEventListener('keydown',e=>{if(e.key==='Enter')openProjectPDF(el.dataset.project)})});
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+document.getElementById('modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function setLanguage(lang){currentLang=lang;const ar=lang==='ar';document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';document.body.classList.toggle('ar',ar);document.body.classList.toggle('rtl',ar);document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=ar?el.dataset.ar:el.dataset.en});document.getElementById('langBtn').textContent=ar?'English':'العربية';}
+document.getElementById('langBtn').addEventListener('click',()=>setLanguage(currentLang==='en'?'ar':'en'));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('show'));
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('show')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
